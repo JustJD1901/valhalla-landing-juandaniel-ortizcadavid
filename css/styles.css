@@ -178,6 +178,59 @@ body {
     outline-offset: -2px;
 }
 
+/* Nosotros */
+
+#about {
+    display: grid;
+    gap: 2rem;
+    max-width: 75rem;
+    margin-inline: auto;
+    padding: 3rem 1rem;
+}
+
+.section-label {
+    display: inline-block;
+    margin: 0 0 0.75rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-pill);
+    background-color: var(--color-surface);
+    color: var(--color-accent);
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+#about h2 {
+    margin: 0;
+    font-size: 2rem;
+    line-height: 1.15;
+}
+
+#about h2+p {
+    margin: 1rem 0 1.5rem;
+    color: var(--color-muted);
+}
+
+.about-link {
+    display: inline-block;
+    padding: 0.625rem 1rem;
+    border-radius: var(--radius-pill);
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.about-link:hover {
+    text-decoration: underline;
+}
+
+#about img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-card);
+}
+
 @media (min-width: 48rem) {
     .mobile-menu {
         display: none;
@@ -195,5 +248,16 @@ body {
 
     .hero {
         padding-block: 6rem;
+    }
+
+    #about {
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 3rem;
+        padding-block: 5rem;
+    }
+
+    #about h2 {
+        font-size: 2.75rem;
     }
 }
