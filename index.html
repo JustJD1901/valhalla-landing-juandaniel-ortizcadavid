@@ -5,16 +5,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Valhalla</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
     <a href="#main-content">Saltar al contenido principal</a>
-    <header id="home">
-        <a href="#home">Valhalla</a>
+    <header id="home" class="site-header">
+        <a href="#home" class="brand">Valhalla</a>
+
         <nav aria-label="Navegación principal">
-            <details open>
+            <details class="mobile-menu">
                 <summary>Menú</summary>
-                <ul>
+
+                <ul class="nav-list">
                     <li><a href="#home">Inicio</a></li>
                     <li><a href="#about">Nosotros</a></li>
                     <li><a href="#services">Servicios</a></li>
@@ -22,6 +28,14 @@
                     <li><a href="#testimonials">Testimonios</a></li>
                 </ul>
             </details>
+
+            <ul class="nav-list desktop-menu">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#about">Nosotros</a></li>
+                <li><a href="#services">Servicios</a></li>
+                <li><a href="#faq">Preguntas</a></li>
+                <li><a href="#testimonials">Testimonios</a></li>
+            </ul>
         </nav>
     </header>
 
