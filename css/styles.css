@@ -92,6 +92,92 @@ body {
     outline-offset: 3px;
 }
 
+/* Hero */
+
+.hero {
+    padding: 4rem 1rem;
+    text-align: center;
+}
+
+.hero h1 {
+    max-width: 52rem;
+    margin: 0 auto;
+    font-size: 2.25rem;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.hero .accent {
+    color: var(--color-accent);
+}
+
+.hero p {
+    max-width: 34rem;
+    margin: 1.25rem auto 2rem;
+    color: var(--color-muted);
+}
+
+.signup-form {
+    width: 100%;
+    max-width: 28rem;
+    margin-inline: auto;
+    text-align: left;
+}
+
+.signup-form label {
+    display: block;
+    margin-bottom: 0.375rem;
+    font-size: 0.875rem;
+}
+
+.signup-field {
+    display: flex;
+    align-items: center;
+    padding: 0.25rem;
+    border: 1px solid var(--color-muted);
+    border-radius: var(--radius-pill);
+    background-color: var(--color-bg);
+}
+
+.signup-field input {
+    flex: 1;
+    min-width: 0;
+    padding: 0.625rem 0.75rem;
+    border: 0;
+    border-radius: var(--radius-pill);
+    background-color: transparent;
+    color: var(--color-text);
+    font: inherit;
+}
+
+.signup-field input::placeholder {
+    color: var(--color-muted);
+}
+
+.signup-field button {
+    padding: 0.75rem 1rem;
+    border: 0;
+    border-radius: var(--radius-pill);
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.signup-field button:hover {
+    text-decoration: underline;
+}
+
+.signup-field:focus-within {
+    border-color: var(--color-accent);
+}
+
+.signup-field input:user-invalid {
+    outline: 2px solid var(--color-error);
+    outline-offset: -2px;
+}
+
 @media (min-width: 48rem) {
     .mobile-menu {
         display: none;
@@ -101,5 +187,13 @@ body {
         display: flex;
         align-items: center;
         gap: 0.5rem;
+    }
+
+    .hero h1 {
+        font-size: 3.5rem;
+    }
+
+    .hero {
+        padding-block: 6rem;
     }
 }
