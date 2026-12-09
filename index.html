@@ -68,8 +68,7 @@
                     Conoce más <span aria-hidden="true">→</span>
                 </a>
             </div>
-            <img src="assets/img/Developer Reviewing Code in Low Light.png"
-                alt="Persona programando frente a un monitor" loading="lazy">
+            <img src="assets/img/developer.png" alt="Persona programando frente a un monitor" loading="lazy">
         </section>
 
         <section id="services" aria-labelledby="services-title">
@@ -113,55 +112,90 @@
         </section>
 
         <section id="faq" aria-labelledby="faq-title">
-            <h2 id="faq-title">Preguntas frecuentes</h2>
-            <details>
-                <summary>¿Cómo me registro en el servicio?</summary>
-                <p>Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
-            </details>
-            <details>
-                <summary>¿Qué debo preparar antes de empezar?</summary>
-                <p>Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
-            </details>
-            <details>
-                <summary>¿Mi empresa necesita un equipo técnico propio?</summary>
-                <p>No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.</p>
-            </details>
+            <div class="faq-list">
+                <h2 id="faq-title">Preguntas frecuentes</h2>
+                <details>
+                    <summary>¿Cómo me registro en el servicio?</summary>
+                    <p>Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
+                </details>
+                <details>
+                    <summary>¿Qué debo preparar antes de empezar?</summary>
+                    <p>
+                        Acceso de lectura a tu repositorio y una breve descripción
+                        de tu producto.
+                    </p>
+                </details>
+                <details>
+                    <summary>¿Mi empresa necesita un equipo técnico propio?</summary>
+                    <p>
+                        No. Nuestro reporte está pensado para que cualquier persona
+                        del negocio entienda las prioridades.
+                    </p>
+                </details>
+            </div>
+
             <section aria-labelledby="newsletter-title">
                 <h3 id="newsletter-title">¿Cómo podemos ayudarte?</h3>
-                <p>Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</p>
-                <form aria-labelledby="newsletter-title" action="#faq">
+                <p>
+                    Suscríbete a nuestro boletín y recibe novedades sobre
+                    seguridad y buenas prácticas.
+                </p>
+                <form class="signup-form" aria-labelledby="newsletter-title" method="post">
                     <label for="newsletter-email">Correo electrónico</label>
-                    <input type="email" id="newsletter-email" name="email" autocomplete="email" required>
-                    <button type="submit">Suscribirme</button>
+                    <div class="signup-field">
+                        <input type="email" id="newsletter-email" name="email" placeholder="ejemplo@correo.com"
+                            autocomplete="email" required>
+                        <button type="submit">Suscribirme</button>
+                    </div>
                 </form>
             </section>
         </section>
 
         <section id="testimonials" aria-labelledby="testimonials-title">
             <p class="section-label">Testimonios</p>
-            <h2 id="testimonials-title">Lo que dicen nuestros clientes</h2>
-            <nav aria-label="Seleccionar testimonio">
-                <a href="#testimonial-1" aria-label="1. Testimonio de Amelia Ortiz">1</a>
-                <a href="#testimonial-2" aria-label="2. Testimonio de Jacobo Restrepo">2</a>
-                <a href="#testimonial-3" aria-label="3. Testimonio de Mariana Quintero">3</a>
-            </nav>
+            <div class="testimonials-header">
+                <h2 id="testimonials-title">Lo que dicen nuestros clientes</h2>
+                <nav aria-label="Seleccionar testimonio">
+                    <a href="#testimonial-1" aria-label="1. Testimonio de Amelia Ortiz">1</a>
+                    <a href="#testimonial-2" aria-label="2. Testimonio de Jacobo Restrepo">2</a>
+                    <a href="#testimonial-3" aria-label="3. Testimonio de Mariana Quintero">3</a>
+                </nav>
+            </div>
             <div class="testimonial-list">
                 <figure id="testimonial-1" tabindex="-1">
-                    <figcaption><strong>Amelia Ortiz</strong>, Gerente general</figcaption>
+                    <figcaption>
+                        <img src="assets/img/amelia.png" alt="" width="48" height="48">
+                        <span>
+                            <strong>Amelia Ortiz</strong>
+                            Gerente general
+                        </span>
+                    </figcaption>
                     <blockquote>
                         <p>Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo.
                         </p>
                     </blockquote>
                 </figure>
                 <figure id="testimonial-2" tabindex="-1">
-                    <figcaption><strong>Jacobo Restrepo</strong>, CTO</figcaption>
+                    <figcaption>
+                        <img src="assets/img/jacobo.png" alt="" width="48" height="48">
+                        <span>
+                            <strong>Jacobo Restrepo</strong>
+                            CTO
+                        </span>
+                    </figcaption>
                     <blockquote>
                         <p>Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada
                             trimestre.</p>
                     </blockquote>
                 </figure>
                 <figure id="testimonial-3" tabindex="-1">
-                    <figcaption><strong>Mariana Quintero</strong>, Líder de producto</figcaption>
+                    <figcaption>
+                        <img src="assets/img/mariana.png" alt="" width="48" height="48">
+                        <span>
+                            <strong>Mariana Quintero</strong>
+                            Líder de producto
+                        </span>
+                    </figcaption>
                     <blockquote>
                         <p>Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde
                             el día uno.
