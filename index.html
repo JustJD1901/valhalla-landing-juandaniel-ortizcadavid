@@ -12,7 +12,7 @@
 </head>
 
 <body>
-    <a href="#main-content">Saltar al contenido principal</a>
+    <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
     <header id="home" class="site-header">
         <a href="#home" class="brand">Valhalla</a>
 
@@ -39,7 +39,7 @@
         </nav>
     </header>
 
-    <main id="main-content">
+    <main id="main-content" tabindex="-1">
         <section class="hero" aria-labelledby="hero-title">
             <h1 id="hero-title"><span class="accent">Soluciones inteligentes para hacer crecer</span> tu negocio en
                 línea</h1>
@@ -207,13 +207,16 @@
     </main>
 
     <footer>
-        <small>© 2026 Valhalla. Todos los derechos reservados.</small>
-        <nav aria-label="Pie de página">
-            <a href="#about">Nosotros</a>
-            <a href="#services">Servicios</a>
-            <a href="#testimonials">Testimonios</a>
-            <a href="#home">Volver arriba ↑</a>
-        </nav>
+        <div class="footer-content">
+            <small>© 2026 Valhalla. Todos los derechos reservados.</small>
+
+            <nav aria-label="Pie de página">
+                <a href="#about">Nosotros</a>
+                <a href="#services">Servicios</a>
+                <a href="#testimonials">Testimonios</a>
+                <a href="#home">Volver arriba <span aria-hidden="true">↑</span></a>
+            </nav>
+        </div>
     </footer>
 </body>
 
